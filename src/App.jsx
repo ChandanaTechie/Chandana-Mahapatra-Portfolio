@@ -43,7 +43,7 @@ function App() {
       <header className="hero-section">
         <nav className="navbar">
  <a className="nav-logo" href="#home">
-  <img src="/profilepic.jpg" alt="Chandana Mahapatra" className="nav-photo" />
+  <img src={`${import.meta.env.BASE_URL}profilepic.jpg`} alt="Chandana Mahapatra" className="nav-photo" />
   <span>Java Engineer</span>
 </a>
 
@@ -543,7 +543,7 @@ function App() {
                   </div>
                 </a>
 
-           <a href="/resume.pdf" className="contact-link-card resume-card" download>
+           <a    href={`${import.meta.env.BASE_URL}resume.pdf`}  className="contact-link-card resume-card" download>
            <FaDownload />
            <div>
          <strong>Resume</strong>
