@@ -543,11 +543,11 @@ function App() {
                   </div>
                 </a>
 
-           <a    href={`${import.meta.env.BASE_URL}resume.pdf`}  className="contact-link-card resume-card" download>
+           <a    href={`${import.meta.env.BASE_URL} Chandana_Mahapatra_Resume.doc`}  className="contact-link-card resume-card" download>
            <FaDownload />
            <div>
          <strong>Resume</strong>
-        <span>Download PDF</span>
+        <span>Download DOC</span>
         </div>
         </a>
               </div>
