@@ -543,12 +543,13 @@ function App() {
                   </div>
                 </a>
 
-        <a
-  href={`${import.meta.env.BASE_URL}Chandana_Mahapatra_Resume.docx`}
-  download
->
-  Download  Resume
-</a>
+        <a href={`${import.meta.env.BASE_URL}Chandana_Mahapatra_Resume.docx`} className="contact-link-card" target="_blank" rel="noreferrer">
+                  <FaResume />
+                  <div>
+                    <strong>Resume</strong>
+                    <span>Download</span>
+                  </div>
+                </a>
               </div>
             </div>
           </div>
