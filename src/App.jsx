@@ -544,7 +544,7 @@ function App() {
                 </a>
 
         <a href={`${import.meta.env.BASE_URL}Chandana_Mahapatra_Resume.docx`} className="contact-link-card" target="_blank" rel="noreferrer">
-                  <FaResume />
+                  <FaDownload />
                   <div>
                     <strong>Resume</strong>
                     <span>Download</span>
